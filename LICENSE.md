@@ -71,9 +71,11 @@ Miscellaneous
 3. **Notices:** All notices must be in writing and delivered digitally to 7010 Cole Creek Dr, Converse, TX 78109, United States. Audio Oral signatures voiceprint verification is acceptable for authenticity through AI Voice transparency Notice + User Audio Consent Verification Process Technology developed by Roboto SAI, LLC.
 Available only to few regions and select partner entities with access to the Roboto SAI, LLC AI Voice Transparency Notice + User Audio Consent Verification Process Technology.
 
-[Roboto-SAI-LLC](https://roboto-sai.com)
+[Roboto SAI LLC](https://roboto-sai.com)
 
-[Roberto Villarreal Martinez]($emailto🤖🦾roboto@roboto-sai.com)
+CEO & Founder
+
+[Roberto Villarreal Martinez](mailto:roboto@roboto-sai.com)
 
 _Roboto SAI, LLC_
 
